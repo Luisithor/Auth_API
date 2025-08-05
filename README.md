@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Client
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.10.
@@ -63,4 +64,6 @@ For more information on using the Angular CLI, including detailed command refere
 # Auth_API
 # Auth_API
 # Auth_API
+=======
+>>>>>>> 12759d0 (first commit)
 # Auth_API
